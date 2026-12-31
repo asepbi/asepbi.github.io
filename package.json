@@ -1,0 +1,14 @@
+{
+  "name": "syalza-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfolio statis Syalza Pramudya, siap untuk GitHub Pages",
+  "scripts": {
+    "build:css": "tailwindcss -i ./src/tailwind.css -o ./assets/tailwind.css --minify",
+    "check": "node --check script.js"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.1.0",
+    "tailwindcss": "^4.1.0"
+  }
+}
